@@ -1,0 +1,1819 @@
+[
+  {
+    "id": "CAND-0001",
+    "name": "Vivek Oberoi",
+    "title": "Backend Developer",
+    "skills": [
+      "git",
+      "go",
+      "graphql",
+      "spark"
+    ],
+    "experience": "4 years at Paytm as software developer",
+    "education": "B.Sc. Computer Science, Delhi University",
+    "location": "Thiruvananthapuram",
+    "remote": true
+  },
+  {
+    "id": "CAND-0002",
+    "name": "Ananya Gupta",
+    "title": "Product Engineer",
+    "skills": [
+      "angular",
+      "ansible",
+      "ci/cd",
+      "generative ai",
+      "git",
+      "nlp",
+      "prometheus"
+    ],
+    "experience": "5 years at Infosys as backend developer",
+    "education": "Self-taught, no formal degree",
+    "location": "Chandigarh",
+    "remote": false
+  },
+  {
+    "id": "CAND-0003",
+    "name": "Ravi Shastri",
+    "title": "Software Development Engineer",
+    "skills": [
+      "airflow",
+      "fastapi",
+      "git",
+      "graphql",
+      "llm",
+      "power bi",
+      "spring boot"
+    ],
+    "experience": "6 months as intern; 1 year as junior dev at a startup",
+    "education": "B.E. Computer Science, IIIT Hyderabad",
+    "location": "Mumbai",
+    "remote": false
+  },
+  {
+    "id": "CAND-0004",
+    "name": "Rohan Joshi",
+    "title": "Data Scientist",
+    "skills": [
+      "ansible",
+      "computer vision",
+      "grafana",
+      "javascript",
+      "prometheus",
+      "scikit-learn",
+      "typescript"
+    ],
+    "experience": "4 years at Uber India as data engineer",
+    "education": "M.Tech Computer Science, IIT Bombay",
+    "location": "Jaipur",
+    "remote": false
+  },
+  {
+    "id": "CAND-0005",
+    "name": "Ananya Gupta",
+    "title": "Software Development Engineer",
+    "skills": [
+      "gcp",
+      "jenkins",
+      "postgresql",
+      "python",
+      "pytorch",
+      "typescript"
+    ],
+    "experience": "6 months as intern; 1 year as junior dev at a startup",
+    "education": "B.E. Computer Science, NSIT Delhi",
+    "location": "Indore",
+    "remote": true
+  },
+  {
+    "id": "CAND-0006",
+    "name": "Ananya Gupta",
+    "title": "AI Researcher",
+    "skills": [
+      "computer vision",
+      "fastapi",
+      "generative ai",
+      "graphql",
+      "javascript",
+      "jenkins",
+      "kafka",
+      "machine learning",
+      "pytorch",
+      "sql"
+    ],
+    "experience": "15 years of experience; CTO of a fintech startup for 5 years",
+    "education": "B.Tech Computer Science, IIT Madras",
+    "location": "Thiruvananthapuram",
+    "remote": true
+  },
+  {
+    "id": "CAND-0007",
+    "name": "Siddharth Prabhu",
+    "title": "DevOps Engineer",
+    "skills": [
+      "fastapi",
+      "go",
+      "graphql",
+      "kafka",
+      "machine learning",
+      "pytorch",
+      "rest api",
+      "scikit-learn"
+    ],
+    "experience": "2 years at Razorpay as frontend engineer",
+    "education": "B.Tech Computer Science, IIT Delhi",
+    "location": "Delhi",
+    "remote": false
+  },
+  {
+    "id": "CAND-0008",
+    "name": "Amitabh Saxena",
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "azure",
+      "generative ai",
+      "graphql",
+      "hibernate",
+      "kibana",
+      "postgresql",
+      "rag",
+      "rust",
+      "tableau",
+      "vue"
+    ],
+    "experience": "6 years at PhonePe; senior software developer",
+    "education": "Self-taught, no formal degree",
+    "location": "Jaipur",
+    "remote": false
+  },
+  {
+    "id": "CAND-0009",
+    "name": "Kiran Sethi",
+    "title": "Full Stack Developer",
+    "skills": [
+      "django",
+      "go",
+      "grafana",
+      "numpy",
+      "pandas",
+      "spark"
+    ],
+    "experience": "8 years at Google India as SRE",
+    "education": "B.E. Computer Science, PEC Chandigarh",
+    "location": "Gurgaon",
+    "remote": true
+  },
+  {
+    "id": "CAND-0010",
+    "name": "Amitabh Saxena",
+    "title": "Full Stack Developer",
+    "skills": [
+      "aws",
+      "ci/cd",
+      "deep learning",
+      "docker",
+      "fastapi",
+      "mysql",
+      "pytorch",
+      "spring boot"
+    ],
+    "experience": "15 years of experience; CTO of a fintech startup for 5 years",
+    "education": "B.Sc. Computer Science, Christ University",
+    "location": "Gurgaon",
+    "remote": false
+  },
+  {
+    "id": "CAND-0011",
+    "name": "Kiran Sethi",
+    "title": "Solutions Architect",
+    "skills": [
+      "airflow",
+      "deep learning",
+      "pandas",
+      "redis",
+      "scikit-learn",
+      "terraform"
+    ],
+    "experience": "2 years at Razorpay as frontend engineer",
+    "education": "Self-taught, no formal degree",
+    "location": "Indore",
+    "remote": true
+  },
+  {
+    "id": "CAND-0012",
+    "name": "Neha Saxena",
+    "title": "Principal Engineer",
+    "skills": [
+      "airflow",
+      "fastapi",
+      "langchain",
+      "machine learning",
+      "scikit-learn",
+      "tableau"
+    ],
+    "experience": "10 years at Microsoft India; principal architect for 3 years",
+    "education": "Self-taught, no formal degree",
+    "location": "Hyderabad",
+    "remote": false
+  },
+  {
+    "id": "CAND-0013",
+    "name": "Divya Agarwal",
+    "title": "Solutions Architect",
+    "skills": [
+      "airflow",
+      "docker",
+      "fastapi",
+      "gcp",
+      "jenkins",
+      "node.js",
+      "numpy",
+      "spring boot"
+    ],
+    "experience": "3 years at Deloitte India as data analyst",
+    "education": "B.Tech Computer Science, IIT Kanpur",
+    "location": "Bangalore",
+    "remote": false
+  },
+  {
+    "id": "CAND-0014",
+    "name": "Rhea Kapoor",
+    "title": "Principal Engineer",
+    "skills": [
+      "aws",
+      "ci/cd",
+      "go",
+      "hadoop",
+      "mysql",
+      "postgresql",
+      "scikit-learn",
+      "spring boot",
+      "tensorflow",
+      "terraform"
+    ],
+    "experience": "8 years at Wipro as full stack engineer",
+    "education": "B.Sc. Computer Science, Delhi University",
+    "location": "Noida",
+    "remote": false
+  },
+  {
+    "id": "CAND-0015",
+    "name": "Suresh Iyer",
+    "title": "Tech Lead",
+    "skills": [
+      "gcp",
+      "generative ai",
+      "langchain",
+      "numpy",
+      "prometheus",
+      "rest api",
+      "scikit-learn",
+      "spring boot"
+    ],
+    "experience": "6 months as intern; 1 year as junior dev at a startup",
+    "education": "Self-taught, no formal degree",
+    "location": "Thiruvananthapuram",
+    "remote": false
+  },
+  {
+    "id": "CAND-0016",
+    "name": "Isha Malhotra",
+    "title": "Cloud Engineer",
+    "skills": [
+      "angular",
+      "azure",
+      "deep learning",
+      "git",
+      "go",
+      "java",
+      "llm",
+      "power bi"
+    ],
+    "experience": "2 years at Razorpay as frontend engineer",
+    "education": "B.Tech Computer Science, IIT Bombay",
+    "location": "Mumbai",
+    "remote": false
+  },
+  {
+    "id": "CAND-0017",
+    "name": "Vikram Singh",
+    "title": "Principal Engineer",
+    "skills": [
+      "ansible",
+      "azure",
+      "go",
+      "java",
+      "nlp"
+    ],
+    "experience": "10 years at Microsoft India; principal architect for 3 years",
+    "education": "B.Sc. Computer Science, Mumbai University",
+    "location": "Chandigarh",
+    "remote": false
+  },
+  {
+    "id": "CAND-0018",
+    "name": "Dhruv Khanna",
+    "title": "Site Reliability Engineer",
+    "skills": [
+      "gcp",
+      "kubernetes",
+      "mongodb",
+      "tableau",
+      "tensorflow"
+    ],
+    "experience": "6 years at HCL Technologies as cloud engineer",
+    "education": "B.E. Computer Science, PEC Chandigarh",
+    "location": "Gurgaon",
+    "remote": false
+  },
+  {
+    "id": "CAND-0019",
+    "name": "Sunita Das",
+    "title": "Principal Engineer",
+    "skills": [
+      "aws",
+      "computer vision",
+      "rag",
+      "redis",
+      "scikit-learn",
+      "tensorflow",
+      "typescript"
+    ],
+    "experience": "5 years at Ola as backend engineer",
+    "education": "B.Tech Computer Science, IIT Kanpur",
+    "location": "Indore",
+    "remote": true
+  },
+  {
+    "id": "CAND-0020",
+    "name": "Lakshmi Krishnan",
+    "title": "Frontend Engineer",
+    "skills": [
+      "django",
+      "flask",
+      "langchain",
+      "llm",
+      "numpy"
+    ],
+    "experience": "10 years at Microsoft India; principal architect for 3 years",
+    "education": "M.S. Data Science, IISc Bangalore",
+    "location": "Hyderabad",
+    "remote": true
+  },
+  {
+    "id": "CAND-0021",
+    "name": "Pallavi Nair",
+    "title": "Software Development Engineer",
+    "skills": [
+      "aws",
+      "numpy",
+      "rag",
+      "typescript"
+    ],
+    "experience": "5 years at Infosys as backend developer",
+    "education": "B.E. Computer Science, BITS Pilani",
+    "location": "Jaipur",
+    "remote": true
+  },
+  {
+    "id": "CAND-0022",
+    "name": "Suresh Iyer",
+    "title": "Principal Engineer",
+    "skills": [
+      "airflow",
+      "aws",
+      "fastapi",
+      "generative ai",
+      "kafka",
+      "kibana",
+      "mongodb"
+    ],
+    "experience": "5 years at Ola as backend engineer",
+    "education": "M.S. Data Science, IISc Bangalore",
+    "location": "Indore",
+    "remote": false
+  },
+  {
+    "id": "CAND-0023",
+    "name": "Sanjay Kapoor",
+    "title": "Staff Software Engineer",
+    "skills": [
+      "docker",
+      "gcp",
+      "grpc",
+      "mysql",
+      "pandas",
+      "react",
+      "rust",
+      "scikit-learn",
+      "tableau"
+    ],
+    "experience": "9 years at Zomato; senior platform engineer",
+    "education": "B.Tech Computer Science, IIT Delhi",
+    "location": "Bangalore",
+    "remote": true
+  },
+  {
+    "id": "CAND-0024",
+    "name": "Parul Rastogi",
+    "title": "Site Reliability Engineer",
+    "skills": [
+      "aws",
+      "azure",
+      "ci/cd",
+      "fastapi",
+      "flask",
+      "nlp",
+      "node.js",
+      "vue"
+    ],
+    "experience": "3 years at Deloitte India as data analyst",
+    "education": "B.E. Computer Science, BITS Pilani",
+    "location": "Coimbatore",
+    "remote": false
+  },
+  {
+    "id": "CAND-0025",
+    "name": "Ritika Jain",
+    "title": "Backend Developer",
+    "skills": [
+      "ansible",
+      "ci/cd",
+      "go",
+      "kubernetes",
+      "power bi",
+      "prometheus",
+      "python",
+      "react"
+    ],
+    "experience": "11 years at Oracle India; cloud solutions architect",
+    "education": "B.Tech Computer Science, NIT Surathkal",
+    "location": "Chennai",
+    "remote": false
+  },
+  {
+    "id": "CAND-0026",
+    "name": "Arjun Rathore",
+    "title": "Data Engineer",
+    "skills": [
+      "django",
+      "grafana",
+      "kibana",
+      "rag",
+      "react"
+    ],
+    "experience": "1 year at an early stage startup as ML intern",
+    "education": "B.Tech Computer Science, IIT Madras",
+    "location": "Jaipur",
+    "remote": true
+  },
+  {
+    "id": "CAND-0027",
+    "name": "Arun Sharma",
+    "title": "Cloud Engineer",
+    "skills": [
+      "azure",
+      "computer vision",
+      "django",
+      "generative ai",
+      "grafana",
+      "nlp",
+      "numpy",
+      "postgresql"
+    ],
+    "experience": "3 years at ThoughtWorks as DevOps consultant",
+    "education": "B.E. Computer Science, BITS Pilani",
+    "location": "Jaipur",
+    "remote": true
+  },
+  {
+    "id": "CAND-0028",
+    "name": "Isha Malhotra",
+    "title": "Junior Software Engineer",
+    "skills": [
+      "hadoop",
+      "llm",
+      "numpy",
+      "rust",
+      "typescript"
+    ],
+    "experience": "3 years at Deloitte India as data analyst",
+    "education": "Self-taught, no formal degree",
+    "location": "Indore",
+    "remote": true
+  },
+  {
+    "id": "CAND-0029",
+    "name": "Nandini Chopra",
+    "title": "Senior Software Engineer",
+    "skills": [
+      "computer vision",
+      "deep learning",
+      "django",
+      "grafana",
+      "hadoop",
+      "pandas",
+      "react",
+      "tableau",
+      "terraform"
+    ],
+    "experience": "8 years at Google India as SRE",
+    "education": "B.Tech Computer Science, NIT Surathkal",
+    "location": "Ahmedabad",
+    "remote": false
+  },
+  {
+    "id": "CAND-0030",
+    "name": "Komal Deshmukh",
+    "title": "Data Engineer",
+    "skills": [
+      "grafana",
+      "nlp",
+      "pytorch",
+      "redis",
+      "vue"
+    ],
+    "experience": "6 years at PhonePe; senior software developer",
+    "education": "B.Tech Computer Science, IIT Delhi",
+    "location": "Jaipur",
+    "remote": false
+  },
+  {
+    "id": "CAND-0031",
+    "name": "Ananya Gupta",
+    "title": "Principal Engineer",
+    "skills": [
+      "airflow",
+      "ansible",
+      "django",
+      "fastapi",
+      "grafana",
+      "graphql",
+      "java",
+      "llm",
+      "pytorch",
+      "sql"
+    ],
+    "experience": "2 years at Razorpay as frontend engineer",
+    "education": "B.Tech Computer Science, IIT Bombay",
+    "location": "Kolkata",
+    "remote": true
+  },
+  {
+    "id": "CAND-0032",
+    "name": "Kavita Nair",
+    "title": "Data Scientist",
+    "skills": [
+      "ansible",
+      "django",
+      "docker",
+      "jenkins",
+      "langchain",
+      "numpy",
+      "pandas",
+      "power bi",
+      "vue"
+    ],
+    "experience": "3 years at TCS in data science team",
+    "education": "B.Tech Computer Science, IIT Delhi",
+    "location": "Jaipur",
+    "remote": false
+  },
+  {
+    "id": "CAND-0033",
+    "name": "Bhavna Trivedi",
+    "title": "ML Ops Engineer",
+    "skills": [
+      "computer vision",
+      "go",
+      "javascript",
+      "react",
+      "redis"
+    ],
+    "experience": "4 years at Goldman Sachs India as quant developer",
+    "education": "M.Tech Computer Science, IIT Delhi",
+    "location": "Coimbatore",
+    "remote": false
+  },
+  {
+    "id": "CAND-0034",
+    "name": "Roshni Walia",
+    "title": "Full Stack Developer",
+    "skills": [
+      "angular",
+      "fastapi",
+      "flask",
+      "kubernetes",
+      "tensorflow"
+    ],
+    "experience": "7 years at Flipkart; lead engineer for last 2 years",
+    "education": "M.Tech Computer Science, IIT Delhi",
+    "location": "Delhi",
+    "remote": true
+  },
+  {
+    "id": "CAND-0035",
+    "name": "Pallavi Nair",
+    "title": "AI Researcher",
+    "skills": [
+      "ansible",
+      "computer vision",
+      "fastapi",
+      "kafka",
+      "rest api",
+      "tableau"
+    ],
+    "experience": "6 years at PhonePe; senior software developer",
+    "education": "M.S. Data Science, IISc Bangalore",
+    "location": "Coimbatore",
+    "remote": false
+  },
+  {
+    "id": "CAND-0036",
+    "name": "Manish Tiwari",
+    "title": "Junior Software Engineer",
+    "skills": [
+      "angular",
+      "azure",
+      "gcp",
+      "git",
+      "graphql",
+      "java",
+      "kibana",
+      "react",
+      "tableau",
+      "typescript"
+    ],
+    "experience": "4 years at Goldman Sachs India as quant developer",
+    "education": "M.Tech AI, IIT Hyderabad",
+    "location": "Thiruvananthapuram",
+    "remote": false
+  },
+  {
+    "id": "CAND-0037",
+    "name": "Ritika Jain",
+    "title": "Software Development Engineer",
+    "skills": [
+      "angular",
+      "deep learning",
+      "flask",
+      "grafana",
+      "power bi",
+      "terraform"
+    ],
+    "experience": "3 years at TCS in data science team",
+    "education": "B.E. Computer Science, PEC Chandigarh",
+    "location": "Gurgaon",
+    "remote": false
+  },
+  {
+    "id": "CAND-0038",
+    "name": "Aakash Sinha",
+    "title": "Data Engineer",
+    "skills": [
+      "deep learning",
+      "gcp",
+      "grafana",
+      "kafka",
+      "nlp",
+      "postgresql",
+      "prometheus"
+    ],
+    "experience": "3 years at TCS in data science team",
+    "education": "M.Tech AI, IIT Hyderabad",
+    "location": "Bangalore",
+    "remote": true
+  },
+  {
+    "id": "CAND-0039",
+    "name": "Rhea Kapoor",
+    "title": "Staff Software Engineer",
+    "skills": [
+      "azure",
+      "gcp",
+      "jenkins",
+      "langchain",
+      "react",
+      "scikit-learn",
+      "spark",
+      "tensorflow",
+      "typescript"
+    ],
+    "experience": "12 years at Amazon India; senior SDE",
+    "education": "M.Tech AI, IIT Hyderabad",
+    "location": "Chennai",
+    "remote": true
+  },
+  {
+    "id": "CAND-0040",
+    "name": "Divya Agarwal",
+    "title": "Solutions Architect",
+    "skills": [
+      "django",
+      "gcp",
+      "grpc",
+      "kibana",
+      "pandas",
+      "rest api"
+    ],
+    "experience": "8 years at Swiggy; staff engineer",
+    "education": "B.Tech Computer Science, NIT Trichy",
+    "location": "Jaipur",
+    "remote": true
+  },
+  {
+    "id": "CAND-0041",
+    "name": "Roshni Walia",
+    "title": "Tech Lead",
+    "skills": [
+      "airflow",
+      "generative ai",
+      "grpc",
+      "hadoop",
+      "kibana",
+      "pandas"
+    ],
+    "experience": "8 years at Swiggy; staff engineer",
+    "education": "BCA, Amity University",
+    "location": "Noida",
+    "remote": false
+  },
+  {
+    "id": "CAND-0042",
+    "name": "Pooja Rao",
+    "title": "Solutions Architect",
+    "skills": [
+      "ci/cd",
+      "fastapi",
+      "grpc",
+      "react",
+      "spark",
+      "tableau",
+      "vue"
+    ],
+    "experience": "7 years at MakeMyTrip as full stack developer",
+    "education": "B.E. Computer Science, IIIT Hyderabad",
+    "location": "Ahmedabad",
+    "remote": true
+  },
+  {
+    "id": "CAND-0043",
+    "name": "Ananya Gupta",
+    "title": "AI Researcher",
+    "skills": [
+      "angular",
+      "ansible",
+      "docker",
+      "gcp",
+      "git",
+      "go",
+      "hadoop",
+      "mongodb",
+      "tensorflow"
+    ],
+    "experience": "3 years at Deloitte India as data analyst",
+    "education": "M.S. Data Science, IISc Bangalore",
+    "location": "Hyderabad",
+    "remote": true
+  },
+  {
+    "id": "CAND-0044",
+    "name": "Harsh Mehta",
+    "title": "Product Engineer",
+    "skills": [
+      "kafka",
+      "kibana",
+      "mysql",
+      "rest api",
+      "rust"
+    ],
+    "experience": "2 years at a Bangalore-based startup as junior developer",
+    "education": "B.Tech Computer Science, IIT Bombay",
+    "location": "Chandigarh",
+    "remote": false
+  },
+  {
+    "id": "CAND-0045",
+    "name": "Bhavna Trivedi",
+    "title": "Backend Developer",
+    "skills": [
+      "aws",
+      "flask",
+      "git",
+      "go",
+      "langchain",
+      "machine learning",
+      "node.js",
+      "pandas",
+      "rest api",
+      "tensorflow"
+    ],
+    "experience": "6 years at HCL Technologies as cloud engineer",
+    "education": "M.S. Data Science, IISc Bangalore",
+    "location": "Indore",
+    "remote": false
+  },
+  {
+    "id": "CAND-0046",
+    "name": "Arjun Rathore",
+    "title": "Solutions Architect",
+    "skills": [
+      "hibernate",
+      "langchain",
+      "llm",
+      "nlp",
+      "prometheus",
+      "python",
+      "scikit-learn",
+      "spring boot"
+    ],
+    "experience": "2 years at Razorpay as frontend engineer",
+    "education": "M.S. Machine Learning, IIIT Hyderabad",
+    "location": "Pune",
+    "remote": false
+  },
+  {
+    "id": "CAND-0047",
+    "name": "Gaurav Thakur",
+    "title": "Tech Lead",
+    "skills": [
+      "go",
+      "graphql",
+      "mysql",
+      "node.js",
+      "pytorch",
+      "sql",
+      "tableau",
+      "terraform",
+      "typescript",
+      "vue"
+    ],
+    "experience": "10 years at Microsoft India; principal architect for 3 years",
+    "education": "B.E. Computer Science, DTU Delhi",
+    "location": "Mumbai",
+    "remote": true
+  },
+  {
+    "id": "CAND-0048",
+    "name": "Neha Saxena",
+    "title": "Data Engineer",
+    "skills": [
+      "ci/cd",
+      "django",
+      "docker",
+      "git",
+      "kafka",
+      "rest api",
+      "rust",
+      "terraform"
+    ],
+    "experience": "9 years at Zomato; senior platform engineer",
+    "education": "M.S. Data Science, IISc Bangalore",
+    "location": "Kolkata",
+    "remote": false
+  },
+  {
+    "id": "CAND-0049",
+    "name": "Harsh Mehta",
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "kafka",
+      "kubernetes",
+      "power bi",
+      "sql",
+      "typescript"
+    ],
+    "experience": "6 months as intern; 1 year as junior dev at a startup",
+    "education": "M.Tech Computer Science, IIT Bombay",
+    "location": "Ahmedabad",
+    "remote": true
+  },
+  {
+    "id": "CAND-0050",
+    "name": "Pranav Mishra",
+    "title": "Senior Software Engineer",
+    "skills": [
+      "hadoop",
+      "kafka",
+      "kubernetes",
+      "numpy",
+      "spark",
+      "spring boot"
+    ],
+    "experience": "8 years at Google India as SRE",
+    "education": "M.S. Machine Learning, IIIT Hyderabad",
+    "location": "Mumbai",
+    "remote": true
+  },
+  {
+    "id": "CAND-0051",
+    "name": "Amitabh Saxena",
+    "title": "Tech Lead",
+    "skills": [
+      "angular",
+      "java",
+      "kafka",
+      "kibana",
+      "mysql",
+      "react",
+      "redis"
+    ],
+    "experience": "8 years at Google India as SRE",
+    "education": "B.Sc. Computer Science, Christ University",
+    "location": "Pune",
+    "remote": false
+  },
+  {
+    "id": "CAND-0052",
+    "name": "Akash Yadav",
+    "title": "Senior Software Engineer",
+    "skills": [
+      "angular",
+      "ci/cd",
+      "langchain",
+      "postgresql",
+      "power bi",
+      "rag",
+      "react"
+    ],
+    "experience": "4 years at Paytm as software developer",
+    "education": "B.Tech Computer Science, IIT Delhi",
+    "location": "Pune",
+    "remote": true
+  },
+  {
+    "id": "CAND-0053",
+    "name": "Rajesh Pillai",
+    "title": "Solutions Architect",
+    "skills": [
+      "generative ai",
+      "hibernate",
+      "java",
+      "kafka",
+      "machine learning",
+      "spring boot"
+    ],
+    "experience": "10 years at Microsoft India; principal architect for 3 years",
+    "education": "M.S. Machine Learning, IIIT Hyderabad",
+    "location": "Hyderabad",
+    "remote": false
+  },
+  {
+    "id": "CAND-0054",
+    "name": "Priya Patel",
+    "title": "Software Development Engineer",
+    "skills": [
+      "azure",
+      "git",
+      "javascript",
+      "rag"
+    ],
+    "experience": "4 years at Goldman Sachs India as quant developer",
+    "education": "B.Tech Computer Science, IIT Bombay",
+    "location": "Bangalore",
+    "remote": true
+  },
+  {
+    "id": "CAND-0055",
+    "name": "Lakshmi Krishnan",
+    "title": "Frontend Engineer",
+    "skills": [
+      "angular",
+      "deep learning",
+      "django",
+      "docker",
+      "generative ai",
+      "go",
+      "mongodb",
+      "postgresql",
+      "python",
+      "react"
+    ],
+    "experience": "4 years at Uber India as data engineer",
+    "education": "B.E. Computer Science, PEC Chandigarh",
+    "location": "Indore",
+    "remote": true
+  },
+  {
+    "id": "CAND-0056",
+    "name": "Suresh Iyer",
+    "title": "Platform Engineer",
+    "skills": [
+      "computer vision",
+      "deep learning",
+      "fastapi",
+      "hadoop",
+      "power bi",
+      "rust",
+      "spark",
+      "sql"
+    ],
+    "experience": "5 years at Infosys as backend developer",
+    "education": "BCA, Amity University",
+    "location": "Ahmedabad",
+    "remote": true
+  },
+  {
+    "id": "CAND-0057",
+    "name": "Naman Agarwal",
+    "title": "Staff Software Engineer",
+    "skills": [
+      "azure",
+      "gcp",
+      "go",
+      "power bi",
+      "pytorch",
+      "rest api",
+      "rust"
+    ],
+    "experience": "6 years at HCL Technologies as cloud engineer",
+    "education": "BCA, Amity University",
+    "location": "Chennai",
+    "remote": true
+  },
+  {
+    "id": "CAND-0058",
+    "name": "Siddharth Prabhu",
+    "title": "Backend Developer",
+    "skills": [
+      "ansible",
+      "azure",
+      "javascript",
+      "jenkins",
+      "langchain",
+      "nlp",
+      "numpy",
+      "postgresql",
+      "react",
+      "tableau"
+    ],
+    "experience": "5 years at Jio Platforms as ML engineer",
+    "education": "M.Tech Computer Science, IIT Delhi",
+    "location": "Coimbatore",
+    "remote": false
+  },
+  {
+    "id": "CAND-0059",
+    "name": "Rishabh Jain",
+    "title": "Site Reliability Engineer",
+    "skills": [
+      "jenkins",
+      "langchain",
+      "pytorch",
+      "typescript"
+    ],
+    "experience": "4 years at Uber India as data engineer",
+    "education": "B.Tech Computer Science, NIT Trichy",
+    "location": "Gurgaon",
+    "remote": true
+  },
+  {
+    "id": "CAND-0060",
+    "name": "Aakash Sinha",
+    "title": "Solutions Architect",
+    "skills": [
+      "graphql",
+      "langchain",
+      "machine learning",
+      "mongodb",
+      "numpy",
+      "python",
+      "scikit-learn",
+      "sql",
+      "tensorflow"
+    ],
+    "experience": "11 years at Oracle India; cloud solutions architect",
+    "education": "B.Tech Computer Science, IIT Madras",
+    "location": "Coimbatore",
+    "remote": true
+  },
+  {
+    "id": "CAND-0061",
+    "name": "Anjali Mahajan",
+    "title": "Cloud Engineer",
+    "skills": [
+      "machine learning",
+      "postgresql",
+      "python",
+      "react",
+      "spring boot"
+    ],
+    "experience": "5 years at Ola as backend engineer",
+    "education": "B.E. Computer Science, IIIT Hyderabad",
+    "location": "Noida",
+    "remote": false
+  },
+  {
+    "id": "CAND-0062",
+    "name": "Meera Choudhury",
+    "title": "Site Reliability Engineer",
+    "skills": [
+      "grafana",
+      "graphql",
+      "java",
+      "javascript",
+      "tensorflow"
+    ],
+    "experience": "3 years at Deloitte India as data analyst",
+    "education": "B.Sc. Computer Science, Delhi University",
+    "location": "Chennai",
+    "remote": true
+  },
+  {
+    "id": "CAND-0063",
+    "name": "Arun Sharma",
+    "title": "Solutions Architect",
+    "skills": [
+      "ci/cd",
+      "go",
+      "kubernetes",
+      "mysql",
+      "scikit-learn"
+    ],
+    "experience": "2 years at Razorpay as frontend engineer",
+    "education": "M.S. Machine Learning, IIIT Hyderabad",
+    "location": "Chandigarh",
+    "remote": true
+  },
+  {
+    "id": "CAND-0064",
+    "name": "Tanvi Kulkarni",
+    "title": "Site Reliability Engineer",
+    "skills": [
+      "angular",
+      "ci/cd",
+      "git",
+      "grpc",
+      "kibana",
+      "rest api",
+      "tableau"
+    ],
+    "experience": "2 years at a Bangalore-based startup as junior developer",
+    "education": "B.E. Computer Science, PEC Chandigarh",
+    "location": "Ahmedabad",
+    "remote": false
+  },
+  {
+    "id": "CAND-0065",
+    "name": "Pranav Mishra",
+    "title": "Software Development Engineer",
+    "skills": [
+      "java",
+      "javascript",
+      "langchain",
+      "machine learning",
+      "pandas",
+      "rest api",
+      "spark",
+      "vue"
+    ],
+    "experience": "10 years at Microsoft India; principal architect for 3 years",
+    "education": "B.Tech Computer Science, NIT Surathkal",
+    "location": "Chandigarh",
+    "remote": false
+  },
+  {
+    "id": "CAND-0066",
+    "name": "Karthik Subramanian",
+    "title": "Backend Developer",
+    "skills": [
+      "flask",
+      "gcp",
+      "generative ai",
+      "graphql",
+      "mongodb",
+      "numpy",
+      "rest api",
+      "spark",
+      "spring boot"
+    ],
+    "experience": "8 years at Google India as SRE",
+    "education": "B.E. Computer Science, NSIT Delhi",
+    "location": "Ahmedabad",
+    "remote": true
+  },
+  {
+    "id": "CAND-0067",
+    "name": "Rohan Joshi",
+    "title": "Frontend Engineer",
+    "skills": [
+      "airflow",
+      "flask",
+      "git",
+      "hadoop",
+      "jenkins",
+      "rust"
+    ],
+    "experience": "2 years at Razorpay as frontend engineer",
+    "education": "B.Tech Computer Science, IIT Delhi",
+    "location": "Bangalore",
+    "remote": false
+  },
+  {
+    "id": "CAND-0068",
+    "name": "Trisha Sen",
+    "title": "Junior Software Engineer",
+    "skills": [
+      "airflow",
+      "computer vision",
+      "django",
+      "grpc",
+      "mongodb",
+      "mysql",
+      "postgresql",
+      "pytorch",
+      "spring boot"
+    ],
+    "experience": "6 years at PhonePe; senior software developer",
+    "education": "B.Tech Computer Science, IIT Delhi",
+    "location": "Pune",
+    "remote": false
+  },
+  {
+    "id": "CAND-0069",
+    "name": "Rajesh Pillai",
+    "title": "Site Reliability Engineer",
+    "skills": [
+      "azure",
+      "kibana",
+      "mysql",
+      "terraform"
+    ],
+    "experience": "8 years at Wipro as full stack engineer",
+    "education": "B.Tech Computer Science, IIT Kharagpur",
+    "location": "Pune",
+    "remote": true
+  },
+  {
+    "id": "CAND-0070",
+    "name": "Pallavi Nair",
+    "title": "Product Engineer",
+    "skills": [
+      "ci/cd",
+      "deep learning",
+      "go",
+      "kubernetes",
+      "pandas",
+      "spring boot"
+    ],
+    "experience": "3 years at Deloitte India as data analyst",
+    "education": "B.E. Computer Science, BITS Pilani",
+    "location": "Ahmedabad",
+    "remote": false
+  },
+  {
+    "id": "CAND-0071",
+    "name": "Smita Patil",
+    "title": "Solutions Architect",
+    "skills": [
+      "hadoop",
+      "langchain",
+      "llm",
+      "postgresql",
+      "power bi",
+      "terraform",
+      "vue"
+    ],
+    "experience": "3 years at Deloitte India as data analyst",
+    "education": "B.Tech Computer Science, IIT Kanpur",
+    "location": "Chandigarh",
+    "remote": false
+  },
+  {
+    "id": "CAND-0072",
+    "name": "Mohan Bhatt",
+    "title": "Frontend Engineer",
+    "skills": [
+      "azure",
+      "ci/cd",
+      "fastapi",
+      "flask",
+      "generative ai",
+      "go",
+      "grafana",
+      "pandas",
+      "react"
+    ],
+    "experience": "7 years at Flipkart; lead engineer for last 2 years",
+    "education": "MCA, VIT Vellore",
+    "location": "Noida",
+    "remote": false
+  },
+  {
+    "id": "CAND-0073",
+    "name": "Siddharth Prabhu",
+    "title": "Site Reliability Engineer",
+    "skills": [
+      "ansible",
+      "git",
+      "grpc",
+      "rest api",
+      "rust",
+      "terraform"
+    ],
+    "experience": "4 years at Uber India as data engineer",
+    "education": "B.E. Computer Science, DTU Delhi",
+    "location": "Mumbai",
+    "remote": false
+  },
+  {
+    "id": "CAND-0074",
+    "name": "Yash Shah",
+    "title": "Product Engineer",
+    "skills": [
+      "deep learning",
+      "docker",
+      "gcp",
+      "git",
+      "graphql",
+      "langchain",
+      "numpy",
+      "rag",
+      "tensorflow"
+    ],
+    "experience": "4 years at Paytm as software developer",
+    "education": "B.E. Computer Science, NSIT Delhi",
+    "location": "Pune",
+    "remote": false
+  },
+  {
+    "id": "CAND-0075",
+    "name": "Siddharth Prabhu",
+    "title": "Product Engineer",
+    "skills": [
+      "deep learning",
+      "hadoop",
+      "llm",
+      "machine learning",
+      "rest api",
+      "tensorflow"
+    ],
+    "experience": "5 years at Ola as backend engineer",
+    "education": "B.Sc. Computer Science, Delhi University",
+    "location": "Kolkata",
+    "remote": true
+  },
+  {
+    "id": "CAND-0076",
+    "name": "Shweta Bansal",
+    "title": "Staff Software Engineer",
+    "skills": [
+      "ansible",
+      "langchain",
+      "prometheus",
+      "spark"
+    ],
+    "experience": "12 years at Amazon India; senior SDE",
+    "education": "B.Sc. Computer Science, Mumbai University",
+    "location": "Thiruvananthapuram",
+    "remote": false
+  },
+  {
+    "id": "CAND-0077",
+    "name": "Parul Rastogi",
+    "title": "Senior Software Engineer",
+    "skills": [
+      "ansible",
+      "flask",
+      "graphql",
+      "mongodb",
+      "node.js",
+      "postgresql",
+      "redis",
+      "spring boot",
+      "sql",
+      "terraform"
+    ],
+    "experience": "5 years at Jio Platforms as ML engineer",
+    "education": "B.Tech Computer Science, NIT Trichy",
+    "location": "Chennai",
+    "remote": false
+  },
+  {
+    "id": "CAND-0078",
+    "name": "Parul Rastogi",
+    "title": "Principal Engineer",
+    "skills": [
+      "ci/cd",
+      "hibernate",
+      "java",
+      "javascript",
+      "kubernetes",
+      "mongodb",
+      "mysql",
+      "react",
+      "terraform"
+    ],
+    "experience": "6 years at HCL Technologies as cloud engineer",
+    "education": "M.Tech Computer Science, IIT Delhi",
+    "location": "Delhi",
+    "remote": true
+  },
+  {
+    "id": "CAND-0079",
+    "name": "Ravi Shastri",
+    "title": "Site Reliability Engineer",
+    "skills": [
+      "ansible",
+      "kibana",
+      "pandas",
+      "react",
+      "spring boot",
+      "terraform"
+    ],
+    "experience": "4 years at Uber India as data engineer",
+    "education": "B.E. Computer Science, IIIT Hyderabad",
+    "location": "Chennai",
+    "remote": false
+  },
+  {
+    "id": "CAND-0080",
+    "name": "Kavita Nair",
+    "title": "Staff Software Engineer",
+    "skills": [
+      "airflow",
+      "aws",
+      "gcp",
+      "kubernetes",
+      "machine learning",
+      "nlp",
+      "node.js",
+      "numpy",
+      "react",
+      "terraform"
+    ],
+    "experience": "3 years at ThoughtWorks as DevOps consultant",
+    "education": "Self-taught, no formal degree",
+    "location": "Noida",
+    "remote": true
+  },
+  {
+    "id": "CAND-0081",
+    "name": "Gaurav Thakur",
+    "title": "Machine Learning Engineer",
+    "skills": [
+      "django",
+      "graphql",
+      "grpc",
+      "llm",
+      "pandas"
+    ],
+    "experience": "6 months as intern; 1 year as junior dev at a startup",
+    "education": "B.Sc. Computer Science, Christ University",
+    "location": "Thiruvananthapuram",
+    "remote": false
+  },
+  {
+    "id": "CAND-0082",
+    "name": "Pallavi Nair",
+    "title": "AI Researcher",
+    "skills": [
+      "airflow",
+      "ci/cd",
+      "deep learning",
+      "fastapi",
+      "git",
+      "hadoop",
+      "kubernetes",
+      "pandas",
+      "terraform"
+    ],
+    "experience": "4 years at Uber India as data engineer",
+    "education": "B.Tech Computer Science, IIT Kharagpur",
+    "location": "Thiruvananthapuram",
+    "remote": true
+  },
+  {
+    "id": "CAND-0083",
+    "name": "Shweta Bansal",
+    "title": "Junior Software Engineer",
+    "skills": [
+      "go",
+      "graphql",
+      "kubernetes",
+      "machine learning",
+      "mongodb",
+      "pandas",
+      "rust",
+      "tensorflow"
+    ],
+    "experience": "4 years at Paytm as software developer",
+    "education": "B.Sc. Computer Science, Christ University",
+    "location": "Jaipur",
+    "remote": false
+  },
+  {
+    "id": "CAND-0084",
+    "name": "Aditya Kohli",
+    "title": "Full Stack Developer",
+    "skills": [
+      "airflow",
+      "azure",
+      "graphql",
+      "grpc",
+      "java",
+      "kubernetes",
+      "nlp",
+      "sql",
+      "tableau",
+      "typescript"
+    ],
+    "experience": "8 years at Google India as SRE",
+    "education": "M.S. Machine Learning, IIIT Hyderabad",
+    "location": "Thiruvananthapuram",
+    "remote": false
+  },
+  {
+    "id": "CAND-0085",
+    "name": "Kritika Bhat",
+    "title": "Full Stack Developer",
+    "skills": [
+      "java",
+      "javascript",
+      "mongodb",
+      "numpy",
+      "pandas",
+      "spring boot",
+      "vue"
+    ],
+    "experience": "5 years at Ola as backend engineer",
+    "education": "B.Tech Computer Science, NIT Surathkal",
+    "location": "Delhi",
+    "remote": false
+  },
+  {
+    "id": "CAND-0086",
+    "name": "Ravi Shastri",
+    "title": "Junior Software Engineer",
+    "skills": [
+      "ansible",
+      "git",
+      "hibernate",
+      "kafka",
+      "kubernetes",
+      "mongodb",
+      "spark",
+      "sql"
+    ],
+    "experience": "6 months as intern; 1 year as junior dev at a startup",
+    "education": "Self-taught, no formal degree",
+    "location": "Thiruvananthapuram",
+    "remote": false
+  },
+  {
+    "id": "CAND-0087",
+    "name": "Deepika Menon",
+    "title": "Site Reliability Engineer",
+    "skills": [
+      "django",
+      "java",
+      "nlp",
+      "power bi"
+    ],
+    "experience": "6 years at HCL Technologies as cloud engineer",
+    "education": "B.Tech Computer Science, IIT Kanpur",
+    "location": "Noida",
+    "remote": true
+  },
+  {
+    "id": "CAND-0088",
+    "name": "Nandini Chopra",
+    "title": "Cloud Engineer",
+    "skills": [
+      "docker",
+      "kubernetes",
+      "rag",
+      "scikit-learn"
+    ],
+    "experience": "4 years at Paytm as software developer",
+    "education": "B.E. Computer Science, DTU Delhi",
+    "location": "Indore",
+    "remote": false
+  },
+  {
+    "id": "CAND-0089",
+    "name": "Neha Saxena",
+    "title": "Junior Software Engineer",
+    "skills": [
+      "ci/cd",
+      "hibernate",
+      "java",
+      "kafka",
+      "kibana",
+      "numpy",
+      "pytorch",
+      "rag",
+      "redis"
+    ],
+    "experience": "6 months as intern; 1 year as junior dev at a startup",
+    "education": "B.Tech Computer Science, IIT Delhi",
+    "location": "Kolkata",
+    "remote": false
+  },
+  {
+    "id": "CAND-0090",
+    "name": "Roshni Walia",
+    "title": "Data Scientist",
+    "skills": [
+      "git",
+      "grpc",
+      "pytorch",
+      "redis",
+      "spark"
+    ],
+    "experience": "8 years at Wipro as full stack engineer",
+    "education": "MCA, VIT Vellore",
+    "location": "Thiruvananthapuram",
+    "remote": false
+  },
+  {
+    "id": "CAND-0091",
+    "name": "Kritika Bhat",
+    "title": "Backend Developer",
+    "skills": [
+      "angular",
+      "ansible",
+      "aws",
+      "fastapi",
+      "hadoop",
+      "hibernate",
+      "rest api"
+    ],
+    "experience": "1 year at an early stage startup as ML intern",
+    "education": "M.Tech AI, IIT Hyderabad",
+    "location": "Mumbai",
+    "remote": false
+  },
+  {
+    "id": "CAND-0092",
+    "name": "Harsh Mehta",
+    "title": "Product Engineer",
+    "skills": [
+      "ci/cd",
+      "fastapi",
+      "flask",
+      "kafka",
+      "python",
+      "redis",
+      "sql",
+      "tableau",
+      "typescript"
+    ],
+    "experience": "2 years at a Bangalore-based startup as junior developer",
+    "education": "B.Tech Computer Science, IIT Kharagpur",
+    "location": "Ahmedabad",
+    "remote": false
+  },
+  {
+    "id": "CAND-0093",
+    "name": "Amitabh Saxena",
+    "title": "Cloud Engineer",
+    "skills": [
+      "airflow",
+      "grafana",
+      "grpc",
+      "machine learning",
+      "numpy",
+      "react",
+      "redis",
+      "typescript",
+      "vue"
+    ],
+    "experience": "7 years at Flipkart; lead engineer for last 2 years",
+    "education": "B.Sc. Computer Science, Mumbai University",
+    "location": "Delhi",
+    "remote": false
+  },
+  {
+    "id": "CAND-0094",
+    "name": "Divya Agarwal",
+    "title": "Principal Engineer",
+    "skills": [
+      "computer vision",
+      "gcp",
+      "go",
+      "grafana",
+      "hadoop",
+      "kafka",
+      "machine learning",
+      "mongodb",
+      "tableau"
+    ],
+    "experience": "11 years at Oracle India; cloud solutions architect",
+    "education": "B.E. Computer Science, NSIT Delhi",
+    "location": "Chandigarh",
+    "remote": false
+  },
+  {
+    "id": "CAND-0095",
+    "name": "Priya Patel",
+    "title": "Staff Software Engineer",
+    "skills": [
+      "airflow",
+      "aws",
+      "postgresql",
+      "redis",
+      "spark",
+      "sql"
+    ],
+    "experience": "3 years at Deloitte India as data analyst",
+    "education": "B.E. Computer Science, NSIT Delhi",
+    "location": "Coimbatore",
+    "remote": true
+  },
+  {
+    "id": "CAND-0096",
+    "name": "Smita Patil",
+    "title": "AI Researcher",
+    "skills": [
+      "gcp",
+      "git",
+      "grafana",
+      "javascript",
+      "python",
+      "pytorch",
+      "redis",
+      "tensorflow"
+    ],
+    "experience": "4 years at Goldman Sachs India as quant developer",
+    "education": "BCA, Amity University",
+    "location": "Thiruvananthapuram",
+    "remote": true
+  },
+  {
+    "id": "CAND-0097",
+    "name": "Maya Acharya",
+    "title": "Full Stack Developer",
+    "skills": [
+      "ansible",
+      "computer vision",
+      "hadoop",
+      "jenkins",
+      "llm",
+      "power bi",
+      "pytorch",
+      "rag",
+      "tensorflow"
+    ],
+    "experience": "8 years at Google India as SRE",
+    "education": "M.Tech Computer Science, IIT Delhi",
+    "location": "Delhi",
+    "remote": true
+  },
+  {
+    "id": "CAND-0098",
+    "name": "Meera Choudhury",
+    "title": "Tech Lead",
+    "skills": [
+      "jenkins",
+      "nlp",
+      "node.js",
+      "numpy",
+      "tableau"
+    ],
+    "experience": "10 years at Microsoft India; principal architect for 3 years",
+    "education": "B.E. Computer Science, NSIT Delhi",
+    "location": "Noida",
+    "remote": true
+  },
+  {
+    "id": "CAND-0099",
+    "name": "Sonali Bose",
+    "title": "Data Engineer",
+    "skills": [
+      "azure",
+      "deep learning",
+      "docker",
+      "git",
+      "kibana",
+      "machine learning",
+      "redis",
+      "scikit-learn",
+      "spring boot",
+      "tableau"
+    ],
+    "experience": "2 years at Razorpay as frontend engineer",
+    "education": "M.Tech Computer Science, IIT Bombay",
+    "location": "Indore",
+    "remote": false
+  },
+  {
+    "id": "CAND-0100",
+    "name": "Arun Sharma",
+    "title": "Tech Lead",
+    "skills": [
+      "deep learning",
+      "grafana",
+      "jenkins",
+      "machine learning",
+      "power bi",
+      "redis",
+      "spark",
+      "tensorflow"
+    ],
+    "experience": "5 years at Ola as backend engineer",
+    "education": "B.Tech Computer Science, IIT Kanpur",
+    "location": "Delhi",
+    "remote": true
+  }
+]

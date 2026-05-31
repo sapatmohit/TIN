@@ -1,14 +1,29 @@
+# Python
 .venv/
 __pycache__/
 *.pyc
 *.pyo
-.env
-output/
-.cache/
 *.egg-info/
+.pytest_cache/
+
+# Data & models
 data/
 models/
+output/
+.cache/
+
+# Env
+.env
+
+# macOS
 .DS_Store
+
+# PyTorch
 *.pt
 *.bin
-.pytest_cache/
+
+# Frontend (Next.js + Bun)
+node_modules/
+.next/
+out/
+next-env.d.ts

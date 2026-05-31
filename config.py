@@ -11,10 +11,13 @@ STAGE1_MODEL = os.getenv("STAGE1_MODEL", "BAAI/bge-large-en-v1.5")
 STAGE2_MODEL = os.getenv("STAGE2_MODEL", "BAAI/bge-reranker-large")
 DEVICE = os.getenv("DEVICE", "mps")
 
-FAISS_INDEX_TYPE = "IVF"
-STAGE1_RECALL_K = int(os.getenv("STAGE1_RECALL_K", "200"))
+FAISS_INDEX_TYPE = "FlatIP"
+STAGE1_RECALL_K = int(os.getenv("STAGE1_RECALL_K", "50"))
 FINAL_TOP_K = int(os.getenv("FINAL_TOP_K", "20"))
 MIN_SCORE_CUTOFF = float(os.getenv("MIN_SCORE_CUTOFF", "0.30"))
+
+DEFAULT_BATCH_SIZE = 64
+RERANKER_BATCH_SIZE = 64
 
 WEIGHTS = {
     "semantic_match": 0.40,
