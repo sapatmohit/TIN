@@ -4,7 +4,6 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 OUTPUT_DIR = BASE_DIR / "output"
-MODEL_DIR = BASE_DIR / "models"
 CACHE_DIR = BASE_DIR / ".cache"
 
 STAGE1_MODEL = os.getenv("STAGE1_MODEL", "BAAI/bge-large-en-v1.5")

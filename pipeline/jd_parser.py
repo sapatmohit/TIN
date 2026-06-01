@@ -1,12 +1,10 @@
 import re
 from dataclasses import dataclass, field
-from typing import Dict, List, Optional, Tuple
+from typing import List, Optional, Tuple
 
 import numpy as np
 import spacy
 from loguru import logger
-
-from config import STAGE1_MODEL, DEVICE
 
 
 @dataclass
@@ -147,17 +145,6 @@ class JDParser:
                     break
 
         return job_req
-
-    def set_embedding(self, job_req: JobRequirements, text: str):
-        from FlagEmbedding import FlagModel
-        model = FlagModel(
-            STAGE1_MODEL,
-            query_instruction_for_retrieval="",
-            use_fp16=True if DEVICE in ("cuda", "mps") else False,
-            devices=[DEVICE] if DEVICE != "cpu" else None,
-        )
-        emb = model.encode([text])[0]
-        job_req.embedding = emb
 
     def _split_sections(self, text: str) -> list[tuple[str, str]]:
         lines = text.split("\n")
